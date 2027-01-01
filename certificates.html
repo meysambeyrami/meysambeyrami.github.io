@@ -7,244 +7,46 @@
 <meta name="description" content="Certificates in panel design with EPLAN, lighting software, drafting tools and professional skills.">
 <meta property="og:title" content="Certificates: courses and training | Meysam Beyrami">
 <meta property="og:description" content="Certificates in panel design with EPLAN, lighting software, drafting tools and professional skills.">
+<meta name="theme-color" content="#faf8f4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
 <link rel="stylesheet" href="styles.css">
-<style>html, body { margin: 0; } body { width: auto; } #root { min-height: 100%; }
-html, body, #root { margin: 0; min-height: 100%; }
-body { background: var(--ds-page); }
-.profile-nav { display: flex; flex-wrap: wrap; gap: 20px; border-bottom: 1px solid var(--ds-hairline); }
-.profile-nav a { padding: 10px 0; color: var(--ds-ink-2); text-decoration: none; }
-.profile-nav a[aria-current="page"] { color: var(--ds-ink); box-shadow: inset 0 -1px 0 var(--ds-ink); }
-@media (max-width: 600px) { .profile-nav a { display: inline-flex; align-items: center; min-height: 44px; } }
-
-.masthead { background: #0a1322; color: #eef4f8; border-radius: 16px; padding: 28px 24px 16px; margin-bottom: 34px; }
-/* Portrait beside the name on desktop, above it on a phone. A plain crop, nothing retouched. */
-.masthead-top { display: flex; align-items: flex-start; gap: 32px; }
-.masthead-body { flex: 1 1 auto; min-width: 0; }
-.masthead-photo { order: 2; flex: 0 0 200px; width: 200px; height: 200px; border-radius: 50%; object-fit: cover; display: block; box-shadow: 0 0 0 1px rgba(169, 198, 226, 0.3), 0 10px 26px rgba(0, 0, 0, 0.35); }
-.masthead-fact { font-size: 11px; letter-spacing: 2.6px; text-transform: uppercase; color: #7fa3c9; }
-.masthead-name { font-family: Georgia, "Times New Roman", serif; font-size: 46px; line-height: 1.02; margin: 12px 0 14px; font-weight: 400; letter-spacing: -0.6px; }
-.masthead-intro { font-size: 15px; line-height: 1.62; color: #c3d3e2; max-width: 64ch; margin: 0 0 16px; }
-.masthead-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
-.masthead-chips span { border: 1px solid #26405e; color: #a9c6e2; border-radius: 999px; padding: 5px 11px; font-size: 11.5px; letter-spacing: 0.4px; }
-.hero-motion { position: relative; border-radius: 10px; overflow: hidden; background: #070d18; }
-.hero-motion img, .hero-motion svg { width: 100%; height: auto; display: block; }
-.hero-motion .poster-narrow { display: none; }
-@media (max-width: 700px) { .hero-motion .poster-wide { display: none; } .hero-motion .poster-narrow { display: block; } }
-.hero-motion svg { position: absolute; inset: 0; height: 100%; opacity: 0; transition: opacity 600ms ease; }
-.hero-motion.is-live svg { opacity: 1; }
-.hero-motion.is-live img { opacity: 0; }
-.masthead-cap { font-size: 11.5px; line-height: 1.5; color: #6f88a6; margin: 12px 0 0; }
-@media (max-width: 700px) {
-  .hero-motion #labels, .hero-motion #cap { display: none; }
-  .hero-motion #brand .brand-eyebrow { display: none; }
-  .hero-motion #brand .brand-name { font-size: 40px; }
-  .hero-motion #brand line { display: none; }
-}
-@media (max-width: 760px) {
-  .masthead-top { flex-direction: column; gap: 18px; }
-  .masthead-photo { order: 0; flex: none; width: 108px; height: 108px; }
-}
-@media (max-width: 600px) {
-  .masthead { padding: 22px 16px 12px; border-radius: 12px; }
-  .masthead-name { font-size: 33px; }
-  .masthead-intro { font-size: 14px; }
-}
-
-
-/* Hero contact actions: one tap to email or LinkedIn, with a copy button beside the email */
-.masthead-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 16px; }
-.masthead-copy { display: grid; gap: 10px; margin: 0 0 20px; }
-@media (min-width: 601px) { .masthead-copy { grid-template-columns: repeat(3, max-content); justify-content: start; gap: 10px 34px; } }
-.masthead-copy-item { display: flex; align-items: center; gap: 10px; min-width: 0; }
-.masthead-copy-label { font-size: 10.5px; letter-spacing: 1.6px; text-transform: uppercase; color: #7fa3c9; }
-.masthead-copy-item a { color: #dbe7f3; text-decoration: none; border-bottom: 1px solid #2a4560; padding-bottom: 1px; font-size: 13px; overflow-wrap: anywhere; }
-@media (max-width: 600px) {
-  .masthead-actions { gap: 8px; margin-bottom: 14px; }
-  .masthead-copy { gap: 8px; margin-bottom: 16px; }
-  .masthead-copy-item { flex-wrap: wrap; gap: 3px 10px; }
-  .masthead-copy-label { width: 100%; }
-  .masthead-copy-item a { font-size: 13px; }
-}
-
-/* Photo album on the Work page: mixed orientations, so the photos keep their own shape in a mosaic */
-.field-grid { columns: 2; column-gap: 16px; margin-top: 10px; }
-@media (min-width: 900px) { .field-grid { columns: 3; } }
-@media (max-width: 600px) { .field-grid { columns: 1; } }
-.field-item { break-inside: avoid; margin: 0 0 18px; }
-.field-shot { display: block; width: 100%; padding: 0; border: 1px solid var(--ds-hairline); border-radius: 8px; background: #fff; overflow: hidden; cursor: zoom-in; font: inherit; }
-.field-shot:hover { border-color: var(--ds-ink-2); }
-.field-shot:focus-visible { outline: 2px solid #2f7a6a; outline-offset: 2px; }
-.field-shot img { width: 100%; height: auto; display: block; }
-/* A tall photo is cropped to a sane height so one picture cannot take over the album */
-.field-item.is-tall .field-shot img { height: 560px; object-fit: cover; object-position: 50% 26%; }
-@media (max-width: 600px) { .field-item.is-tall .field-shot img { height: auto; object-fit: fill; } }
-.field-caption { font-size: 13px; line-height: 1.5; color: var(--ds-ink-2); margin-top: 8px; }
-
-/* Case notes: four short problem cards, design-C typography */
-.cases { margin: 4px 0 0; }
-.case { border-top: 1px solid var(--ds-hairline); padding: 18px 0 18px; }
-.case:last-child { border-bottom: 1px solid var(--ds-hairline); }
-.case-eyebrow { font-size: 10.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--ds-ink-2); }
-.case-title { font-family: Georgia, "Times New Roman", serif; font-size: 21px; line-height: 1.25; font-weight: 400; margin: 7px 0 8px; color: var(--ds-ink); }
-.case-body { font-size: 15px; line-height: 1.62; color: var(--ds-ink-2); margin: 0; max-width: 68ch; }
-@media (max-width: 600px) {
-  .case { padding: 16px 0; }
-  .case-title { font-size: 19px; }
-  .case-body { font-size: 14.5px; }
-}
-.masthead-line { font-family: Georgia, "Times New Roman", serif; font-size: 23px; line-height: 1.3; color: #dbe7f3; margin: 0 0 16px; max-width: 44ch; }
-@media (max-width: 600px) { .masthead-line { font-size: 18.5px; margin-bottom: 14px; } }
-
-/* Working with other disciplines: hub-and-spoke map, list underneath */
-.coord-svg { width: 100%; height: auto; display: block; margin: 8px 0 20px; }
-.coord-centre { display: none; }
-.coord-list { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 34px; }
-.coord-item { border-top: 1px solid var(--ds-hairline); padding-top: 10px; }
-.coord-name { font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase; color: var(--ds-ink); }
-.coord-note { font-size: 14.5px; line-height: 1.55; color: var(--ds-ink-2); margin-top: 5px; }
-@media (max-width: 700px) {
-  .coord-svg { display: none; }
-  .coord-centre { display: block; width: max-content; max-width: 100%; background: #0a1322; color: #eef4f8; border-radius: 999px; padding: 8px 14px; font-size: 11px; letter-spacing: 1.8px; margin: 4px 0 14px; }
-  .coord-list { grid-template-columns: 1fr; gap: 14px; }
-}
-
-/* Writing: one dated row per LinkedIn post, linked to the original */
-.writing { margin: 6px 0 0; }
-.post { border-top: 1px solid var(--ds-hairline); padding: 16px 0 18px; }
-.post:last-child { border-bottom: 1px solid var(--ds-hairline); }
-.post-date { font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase; color: var(--ds-ink-2); }
-.post-title { font-family: Georgia, "Times New Roman", serif; font-size: 20px; line-height: 1.28; font-weight: 400; margin: 6px 0 8px; color: var(--ds-ink); }
-.post-title a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--ds-hairline); }
-.post-summary { font-size: 14.5px; line-height: 1.55; color: var(--ds-ink-2); margin: 0 0 10px; max-width: 72ch; }
-.post-link { font-size: 13px; color: var(--ds-ink); text-decoration: underline; }
-
-/* Page heads for the Work and Notes pages */
-.page-head { margin: 4px 0 28px; }
-.page-kicker { font-size: 11px; letter-spacing: 2.4px; text-transform: uppercase; color: var(--ds-ink-2); }
-.page-title { font-family: Georgia, "Times New Roman", serif; font-size: 30px; font-weight: 400; line-height: 1.2; margin: 8px 0 10px; color: var(--ds-ink); }
-.page-lead { font-size: 15.5px; line-height: 1.6; color: var(--ds-ink-2); margin: 0; max-width: 62ch; }
-@media (max-width: 600px) { .page-title { font-size: 24px; } .page-lead { font-size: 14.5px; } }
-
-/* Engineering figures: HTML and CSS only, so every label stays readable on a phone */
-.fig { margin: 0 0 30px; border: 1px solid var(--ds-hairline); border-radius: 12px; padding: 18px; background: #fff; }
-.fig-head { display: block; margin-bottom: 14px; }
-.fig-title { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 20px; line-height: 1.25; color: var(--ds-ink); }
-.fig-lead { display: block; font-size: 13.5px; line-height: 1.5; color: var(--ds-ink-2); margin-top: 6px; }
-.fig-note { font-size: 12px; line-height: 1.5; color: var(--ds-ink-2); margin-top: 16px; border-top: 1px solid var(--ds-hairline); padding-top: 10px; }
-.fig-note a { color: var(--ds-ink); }
-
-.flow { list-style: none; margin: 0; padding: 0; }
-.flow-step { display: grid; grid-template-columns: 34px 1fr; grid-template-areas: "k t" "k d"; gap: 2px 10px; padding: 12px 0; border-top: 1px solid var(--ds-hairline); }
-.flow-step:first-child { border-top: 0; padding-top: 0; }
-.flow-k { grid-area: k; font-size: 11px; letter-spacing: 1.6px; color: #2f7a6a; padding-top: 3px; }
-.flow-t { grid-area: t; font-size: 15px; color: var(--ds-ink); }
-.flow-d { grid-area: d; font-size: 13.5px; line-height: 1.5; color: var(--ds-ink-2); }
-@media (min-width: 701px) {
-  .flow { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0 16px; }
-  .flow-step { grid-template-columns: 1fr; grid-template-areas: "k" "t" "d"; border-top: 0; border-left: 1px solid var(--ds-hairline); padding: 0 0 0 16px; }
-  .flow-step:first-child { border-left: 0; padding-left: 0; }
-}
-
-.fig-nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 16px; }
-.fig-num { border-top: 2px solid #0a1322; padding-top: 8px; }
-.fig-num .num { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 32px; line-height: 1; color: var(--ds-ink); }
-.fig-num .unit { font-size: 13px; color: #2f7a6a; margin-left: 2px; }
-.fig-num .cap { display: block; font-size: 12px; line-height: 1.4; color: var(--ds-ink-2); margin-top: 5px; }
-.fig-formula { font-family: Menlo, Consolas, monospace; font-size: 13px; line-height: 1.5; background: #f4f1ea; border-radius: 8px; padding: 10px 12px; margin: 0 0 16px; color: var(--ds-ink); overflow-x: auto; }
-
-.fig-cols { display: grid; gap: 18px; }
-@media (min-width: 701px) { .fig-cols { grid-template-columns: 1fr 1fr; } .fig-cols.is-three { grid-template-columns: repeat(3, 1fr); } }
-.fig-col-title { display: block; font-size: 10.5px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--ds-ink-2); margin-bottom: 8px; }
-.fig-list { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6; color: var(--ds-ink); }
-.fig-text { margin: 0; font-size: 14px; line-height: 1.6; color: var(--ds-ink-2); }
-.fig-line { margin: 14px 0 0; font-size: 14px; line-height: 1.6; color: var(--ds-ink-2); }
-
-.chain { display: grid; gap: 0; margin-bottom: 18px; }
-.chain-node { border: 1px solid var(--ds-hairline); border-radius: 10px; padding: 12px; text-align: center; background: #fff; }
-.chain-node .num { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 28px; line-height: 1; color: var(--ds-ink); }
-.chain-node .unit { font-size: 12px; color: #2f7a6a; }
-.chain-node .cap { display: block; font-size: 12px; color: #6b5c59; margin-top: 5px; }
-.chain-node.is-on { background: #0a1322; border-color: #0a1322; }
-.chain-node.is-on .num { color: #eef4f8; }
-.chain-node.is-on .cap { color: #a9c6e2; }
-.chain-node.is-on .unit { color: #7fc9b6; }
-.chain-link { position: relative; height: 22px; }
-.chain-link::after { content: "\2193"; position: absolute; left: 50%; top: 2px; transform: translateX(-50%); font-size: 13px; color: var(--ds-ink-2); }
-@media (min-width: 701px) {
-  .chain { grid-template-columns: 1fr 44px 1fr 44px 1fr; align-items: center; }
-  .chain-link { height: auto; align-self: stretch; }
-  .chain-link::after { content: "\2192"; left: 50%; top: 50%; transform: translate(-50%, -50%); }
-}
-
-.steps { list-style: none; margin: 0; padding: 0; }
-.step { display: grid; grid-template-columns: 40px 1fr; gap: 10px; padding: 10px 0; border-top: 1px solid var(--ds-hairline); }
-.step:first-child { border-top: 0; padding-top: 0; }
-.step-n { font-family: Georgia, "Times New Roman", serif; font-size: 16px; color: #2f7a6a; }
-.step-t { font-size: 14.5px; line-height: 1.5; color: var(--ds-ink); }
-
-.lanes { display: grid; gap: 14px; margin-bottom: 14px; }
-@media (min-width: 701px) { .lanes { grid-template-columns: 1fr 1fr; } }
-.lane { border: 1px solid var(--ds-hairline); border-radius: 10px; padding: 14px; }
-.lane-k { display: block; font-size: 11px; letter-spacing: 1.6px; text-transform: uppercase; color: #2f7a6a; margin-bottom: 8px; }
-
-.fig-band { display: grid; grid-template-columns: 1fr 1fr; border-radius: 8px; overflow: hidden; margin-top: 14px; font-size: 12.5px; }
-.fig-band-a { background: #0a1322; color: #eef4f8; padding: 10px 12px; }
-.fig-band-b { background: #f4f1ea; color: var(--ds-ink); padding: 10px 12px; }
-
-/* Nameplate: ten fields, three columns on a wide screen, stacked on a phone */
-.plate { border-top: 1px solid var(--ds-hairline); }
-.plate-row { display: grid; grid-template-columns: 1fr; gap: 2px 14px; padding: 10px 0; border-bottom: 1px solid var(--ds-hairline); }
-.plate-field { font-size: 14px; color: var(--ds-ink); }
-.plate-token { font-family: Menlo, Consolas, monospace; font-size: 12.5px; color: #2f7a6a; }
-.plate-decides { font-size: 13.5px; line-height: 1.5; color: var(--ds-ink-2); }
-@media (min-width: 701px) {
-  .plate-row { grid-template-columns: 210px 150px 1fr; align-items: baseline; }
-}
-
-/* Design notes: a filterable shelf of cover slides, one card per note */
-.note-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 10px; }
-.note-chip { appearance: none; border: 1px solid var(--ds-hairline); background: transparent; color: var(--ds-ink-2); border-radius: 999px; padding: 7px 13px; font-size: 12.5px; line-height: 1; cursor: pointer; font-family: inherit; min-height: 34px; }
-.note-chip:hover { color: var(--ds-ink); border-color: var(--ds-ink-2); }
-.note-chip.is-on { background: #0a1322; border-color: #0a1322; color: #eef4f8; }
-.note-chip:focus-visible { outline: 2px solid #2f7a6a; outline-offset: 2px; }
-.note-count { font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase; color: var(--ds-ink-2); margin: 0 0 16px; }
-.note-grid { display: grid; grid-template-columns: 1fr; gap: 22px 20px; }
-@media (min-width: 601px) { .note-grid { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 901px) { .note-grid { grid-template-columns: repeat(3, 1fr); } }
-.note { border-top: 1px solid var(--ds-hairline); padding-top: 14px; }
-.note-cover { display: block; width: 100%; padding: 0; border: 1px solid var(--ds-hairline); border-radius: 8px; overflow: hidden; background: #fff; aspect-ratio: 4 / 5; margin-bottom: 12px; cursor: zoom-in; font: inherit; }
-.note-cover:hover { border-color: var(--ds-ink-2); }
-.note-cover:focus-visible { outline: 2px solid #2f7a6a; outline-offset: 2px; }
-.note-cover img { width: 100%; height: 100%; object-fit: contain; display: block; }
-.note-series { font-size: 10px; letter-spacing: 1.6px; text-transform: uppercase; color: #2f7a6a; }
-.note-title { font-family: Georgia, "Times New Roman", serif; font-size: 18px; line-height: 1.28; font-weight: 400; color: var(--ds-ink); margin: 6px 0 7px; }
-.note-what { font-size: 13.5px; line-height: 1.55; color: var(--ds-ink-2); margin: 0 0 8px; }
-.note-meta { font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: var(--ds-ink-2); }
-@media (max-width: 600px) {
-  .note-grid { gap: 18px; }
-  .note-cover { aspect-ratio: 4 / 5; }
-  .note-title { font-size: 17px; }
-}
-
-/* Certificates: the image of each certificate above what it is for */
-.cert-grid { display: grid; grid-template-columns: 1fr; gap: 24px 22px; margin-top: 6px; }
-@media (min-width: 601px) { .cert-grid { grid-template-columns: 1fr 1fr; } }
-.cert { border-top: 1px solid var(--ds-hairline); padding-top: 14px; }
-.cert-shot { display: block; width: 100%; border: 1px solid var(--ds-hairline); border-radius: 8px; background: #fff; aspect-ratio: 4 / 3; padding: 6px; margin-bottom: 12px; cursor: zoom-in; font: inherit; }
-.cert-shot:hover { border-color: var(--ds-ink-2); }
-.cert-shot:focus-visible { outline: 2px solid #2f7a6a; outline-offset: 2px; }
-.cert-shot img { width: 100%; height: 100%; object-fit: contain; display: block; }
-.cert-issuer { font-size: 10px; letter-spacing: 1.6px; text-transform: uppercase; color: #2f7a6a; }
-.cert-title { font-family: Georgia, "Times New Roman", serif; font-size: 18px; line-height: 1.3; font-weight: 400; color: var(--ds-ink); margin: 6px 0 6px; }
-.cert-date { font-size: 12.5px; color: var(--ds-ink-2); }
-.cert-detail { font-size: 12px; color: var(--ds-ink-2); margin: 4px 0 0; }
-@media (max-width: 600px) {
-  .cert-shot { aspect-ratio: 4 / 3; }
-  .cert-title { font-size: 17px; }
-}
-</style>
 </head>
 <body>
-<main dir="auto" lang="en" class="file-card" data-width="fluid"><nav class="profile-nav" aria-label="File pages"><a href="index.html">Profile</a><a href="work.html">Work</a><a href="notes.html">Notes</a><a href="writing.html">Writing</a><a href="certificates.html" aria-current="page">Certificates</a></nav><div class="page-head"><div class="page-kicker">Certificates</div><h2 class="page-title">Courses and certificates</h2><p class="page-lead">Eight certificates: panel design with EPLAN, the lighting software I design with, the drafting tools, and the professional-skills courses I completed in March 2025. Each image is the certificate itself; open one to read it. The DIALux certificate has the date and place of birth removed.</p></div><div class="cert-grid"><article class="cert"><a class="cert-shot" href="assets/cert-eplan-GH4RKYCI.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-eplan-GH4RKYCI.jpg" alt="Certificate: Industrial Electrical Panel Design with EPLAN and Advanced Project Management Fundamentals" loading="lazy"/></a><div class="cert-issuer">Faradars</div><h3 class="cert-title">Industrial Electrical Panel Design with EPLAN and Advanced Project Management Fundamentals</h3><div class="cert-date">19 February 2026</div><p class="cert-detail">Certificate A18CE6A4, checkable at faradars.org</p></article><article class="cert"><a class="cert-shot" href="assets/cert-dialux-MUHRVYGT.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-dialux-MUHRVYGT.jpg" alt="Certificate: DIALux evo user training" loading="lazy"/></a><div class="cert-issuer">DIALux evo training, Mazinoor Lighting</div><h3 class="cert-title">DIALux evo user training</h3><div class="cert-date">January and February 2024</div><p class="cert-detail">Online course, completed successfully</p></article><article class="cert"><a class="cert-shot" href="assets/cert-revit-JPNXQLPZ.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-revit-JPNXQLPZ.jpg" alt="Certificate: Cert Prep: Revit for Electrical Design Professional" loading="lazy"/></a><div class="cert-issuer">LinkedIn Learning</div><h3 class="cert-title">Cert Prep: Revit for Electrical Design Professional</h3><div class="cert-date">26 March 2025</div><p class="cert-detail">2 hours 11 minutes</p></article><article class="cert"><a class="cert-shot" href="assets/cert-autocad-36VZO2RD.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-autocad-36VZO2RD.jpg" alt="Certificate: Learning AutoCAD 2024" loading="lazy"/></a><div class="cert-issuer">LinkedIn Learning</div><h3 class="cert-title">Learning AutoCAD 2024</h3><div class="cert-date">27 March 2025</div><p class="cert-detail">3 hours 4 minutes</p></article><article class="cert"><a class="cert-shot" href="assets/cert-service-55AT46AD.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-service-55AT46AD.jpg" alt="Certificate: Customer Service: Problem-Solving and Troubleshooting" loading="lazy"/></a><div class="cert-issuer">LinkedIn Learning</div><h3 class="cert-title">Customer Service: Problem-Solving and Troubleshooting</h3><div class="cert-date">20 March 2025</div></article><article class="cert"><a class="cert-shot" href="assets/cert-teamwork-VQLJXA2K.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-teamwork-VQLJXA2K.jpg" alt="Certificate: Teamwork Essentials: Stand Out as a Valuable Team Member" loading="lazy"/></a><div class="cert-issuer">LinkedIn Learning</div><h3 class="cert-title">Teamwork Essentials: Stand Out as a Valuable Team Member</h3><div class="cert-date">20 March 2025</div></article><article class="cert"><a class="cert-shot" href="assets/cert-conflict-4NXF6BWV.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-conflict-4NXF6BWV.jpg" alt="Certificate: Managing Team Conflict" loading="lazy"/></a><div class="cert-issuer">LinkedIn Learning</div><h3 class="cert-title">Managing Team Conflict</h3><div class="cert-date">25 March 2025</div></article><article class="cert"><a class="cert-shot" href="assets/cert-adaptable-ZNSTFEQ3.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-adaptable-ZNSTFEQ3.jpg" alt="Certificate: How to Be an Adaptable Employee during Change and Uncertainty" loading="lazy"/></a><div class="cert-issuer">LinkedIn Learning</div><h3 class="cert-title">How to Be an Adaptable Employee during Change and Uncertainty</h3><div class="cert-date">25 March 2025</div></article></div><footer class="file-closing">Last updated 29 December 2026.</footer></main>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+<div class="shell">
+  <aside class="rail">
+  <a class="rail-mark" href="index.html" aria-label="Meysam Beyrami, home"><span>MB</span></a>
+  <div class="rail-id">
+    <p class="rail-name">Meysam Beyrami</p>
+    <p class="rail-role">Senior electrical design engineer</p>
+  </div>
+  <nav class="rail-nav" aria-label="Pages">
+    <a href="index.html"><span class="rail-nav-n">01</span>Profile</a>
+    <a href="work.html"><span class="rail-nav-n">02</span>Portfolio</a>
+    <a href="writing.html"><span class="rail-nav-n">03</span>Writing</a>
+    <a href="certificates.html" aria-current="page"><span class="rail-nav-n">04</span>Certificates</a>
+  </nav>
+  
+  <div class="rail-contact">
+    <a href="mailto:meysambeyrami92@gmail.com">meysambeyrami92@gmail.com</a>
+    <a href="https://www.linkedin.com/in/meysam-beyrami/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="meysam-beyrami-cv-2027.pdf" download>CV (PDF)</a>
+  </div>
+</aside>
+  <main id="main" class="page">
+
+<div class="page-head"><div class="page-kicker">Certificates</div><h1 class="page-title">Courses and certificates</h1><p class="page-lead">Eight certificates: panel design with EPLAN, the lighting software I design with, the drafting tools, and the professional-skills courses I completed in March 2025. Each image is the certificate itself; open one to read it. The DIALux certificate has the date and place of birth removed.</p></div><div class="cert-grid"><article class="cert"><a class="cert-shot" href="assets/cert-eplan-GH4RKYCI.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-eplan-GH4RKYCI.jpg" alt="Certificate: Industrial Electrical Panel Design with EPLAN and Advanced Project Management Fundamentals" loading="lazy"/></a><div class="cert-issuer">Faradars</div><h3 class="cert-title">Industrial Electrical Panel Design with EPLAN and Advanced Project Management Fundamentals</h3><div class="cert-date">19 February 2026</div><p class="cert-detail">Certificate A18CE6A4, checkable at faradars.org</p></article><article class="cert"><a class="cert-shot" href="assets/cert-dialux-MUHRVYGT.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-dialux-MUHRVYGT.jpg" alt="Certificate: DIALux evo user training" loading="lazy"/></a><div class="cert-issuer">DIALux evo training, Mazinoor Lighting</div><h3 class="cert-title">DIALux evo user training</h3><div class="cert-date">January and February 2024</div><p class="cert-detail">Online course, completed successfully</p></article><article class="cert"><a class="cert-shot" href="assets/cert-revit-JPNXQLPZ.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-revit-JPNXQLPZ.jpg" alt="Certificate: Cert Prep: Revit for Electrical Design Professional" loading="lazy"/></a><div class="cert-issuer">LinkedIn Learning</div><h3 class="cert-title">Cert Prep: Revit for Electrical Design Professional</h3><div class="cert-date">26 March 2025</div><p class="cert-detail">2 hours 11 minutes</p></article><article class="cert"><a class="cert-shot" href="assets/cert-autocad-36VZO2RD.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-autocad-36VZO2RD.jpg" alt="Certificate: Learning AutoCAD 2024" loading="lazy"/></a><div class="cert-issuer">LinkedIn Learning</div><h3 class="cert-title">Learning AutoCAD 2024</h3><div class="cert-date">27 March 2025</div><p class="cert-detail">3 hours 4 minutes</p></article><article class="cert"><a class="cert-shot" href="assets/cert-service-55AT46AD.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-service-55AT46AD.jpg" alt="Certificate: Customer Service: Problem-Solving and Troubleshooting" loading="lazy"/></a><div class="cert-issuer">LinkedIn Learning</div><h3 class="cert-title">Customer Service: Problem-Solving and Troubleshooting</h3><div class="cert-date">20 March 2025</div></article><article class="cert"><a class="cert-shot" href="assets/cert-teamwork-VQLJXA2K.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-teamwork-VQLJXA2K.jpg" alt="Certificate: Teamwork Essentials: Stand Out as a Valuable Team Member" loading="lazy"/></a><div class="cert-issuer">LinkedIn Learning</div><h3 class="cert-title">Teamwork Essentials: Stand Out as a Valuable Team Member</h3><div class="cert-date">20 March 2025</div></article><article class="cert"><a class="cert-shot" href="assets/cert-conflict-4NXF6BWV.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-conflict-4NXF6BWV.jpg" alt="Certificate: Managing Team Conflict" loading="lazy"/></a><div class="cert-issuer">LinkedIn Learning</div><h3 class="cert-title">Managing Team Conflict</h3><div class="cert-date">25 March 2025</div></article><article class="cert"><a class="cert-shot" href="assets/cert-adaptable-ZNSTFEQ3.jpg" target="_blank" rel="noreferrer noopener" aria-label="Open the full-size image"><img src="assets/cert-adaptable-ZNSTFEQ3.jpg" alt="Certificate: How to Be an Adaptable Employee during Change and Uncertainty" loading="lazy"/></a><div class="cert-issuer">LinkedIn Learning</div><h3 class="cert-title">How to Be an Adaptable Employee during Change and Uncertainty</h3><div class="cert-date">25 March 2025</div></article></div><footer class="file-closing">Last updated 29 December 2026.</footer>
+  </main>
+</div>
+<nav class="mobilebar" aria-label="Contact">
+  <a class="mobilebar-btn is-primary" href="mailto:meysambeyrami92@gmail.com">Email</a>
+  <a class="mobilebar-btn" href="meysam-beyrami-cv-2027.pdf" download>CV</a>
+  <a class="mobilebar-btn" href="https://www.linkedin.com/in/meysam-beyrami/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+</nav>
+<script src="site.js" defer></script>
+
 </body>
 </html>

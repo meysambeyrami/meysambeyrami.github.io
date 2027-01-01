@@ -7,252 +7,178 @@
 <meta name="description" content="Electrical engineer working on HV, MV and LV distribution in oil and gas, power and industry.">
 <meta property="og:title" content="Meysam Beyrami, electrical engineer">
 <meta property="og:description" content="Electrical engineer working on HV, MV and LV distribution in oil and gas, power and industry.">
+<meta name="theme-color" content="#faf8f4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
 <link rel="stylesheet" href="styles.css">
-<style>html, body { margin: 0; } body { width: auto; } #root { min-height: 100%; }
-html, body, #root { margin: 0; min-height: 100%; }
-body { background: var(--ds-page); }
-.profile-nav { display: flex; flex-wrap: wrap; gap: 20px; border-bottom: 1px solid var(--ds-hairline); }
-.profile-nav a { padding: 10px 0; color: var(--ds-ink-2); text-decoration: none; }
-.profile-nav a[aria-current="page"] { color: var(--ds-ink); box-shadow: inset 0 -1px 0 var(--ds-ink); }
-@media (max-width: 600px) { .profile-nav a { display: inline-flex; align-items: center; min-height: 44px; } }
-
-.masthead { background: #0a1322; color: #eef4f8; border-radius: 16px; padding: 28px 24px 16px; margin-bottom: 34px; }
-/* Portrait beside the name on desktop, above it on a phone. A plain crop, nothing retouched. */
-.masthead-top { display: flex; align-items: flex-start; gap: 32px; }
-.masthead-body { flex: 1 1 auto; min-width: 0; }
-.masthead-photo { order: 2; flex: 0 0 200px; width: 200px; height: 200px; border-radius: 50%; object-fit: cover; display: block; box-shadow: 0 0 0 1px rgba(169, 198, 226, 0.3), 0 10px 26px rgba(0, 0, 0, 0.35); }
-.masthead-fact { font-size: 11px; letter-spacing: 2.6px; text-transform: uppercase; color: #7fa3c9; }
-.masthead-name { font-family: Georgia, "Times New Roman", serif; font-size: 46px; line-height: 1.02; margin: 12px 0 14px; font-weight: 400; letter-spacing: -0.6px; }
-.masthead-intro { font-size: 15px; line-height: 1.62; color: #c3d3e2; max-width: 64ch; margin: 0 0 16px; }
-.masthead-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
-.masthead-chips span { border: 1px solid #26405e; color: #a9c6e2; border-radius: 999px; padding: 5px 11px; font-size: 11.5px; letter-spacing: 0.4px; }
-.hero-motion { position: relative; border-radius: 10px; overflow: hidden; background: #070d18; }
-.hero-motion img, .hero-motion svg { width: 100%; height: auto; display: block; }
-.hero-motion .poster-narrow { display: none; }
-@media (max-width: 700px) { .hero-motion .poster-wide { display: none; } .hero-motion .poster-narrow { display: block; } }
-.hero-motion svg { position: absolute; inset: 0; height: 100%; opacity: 0; transition: opacity 600ms ease; }
-.hero-motion.is-live svg { opacity: 1; }
-.hero-motion.is-live img { opacity: 0; }
-.masthead-cap { font-size: 11.5px; line-height: 1.5; color: #6f88a6; margin: 12px 0 0; }
-@media (max-width: 700px) {
-  .hero-motion #labels, .hero-motion #cap { display: none; }
-  .hero-motion #brand .brand-eyebrow { display: none; }
-  .hero-motion #brand .brand-name { font-size: 40px; }
-  .hero-motion #brand line { display: none; }
-}
-@media (max-width: 760px) {
-  .masthead-top { flex-direction: column; gap: 18px; }
-  .masthead-photo { order: 0; flex: none; width: 108px; height: 108px; }
-}
-@media (max-width: 600px) {
-  .masthead { padding: 22px 16px 12px; border-radius: 12px; }
-  .masthead-name { font-size: 33px; }
-  .masthead-intro { font-size: 14px; }
-}
-
-
-/* Hero contact actions: one tap to email or LinkedIn, with a copy button beside the email */
-.masthead-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 16px; }
-.masthead-copy { display: grid; gap: 10px; margin: 0 0 20px; }
-@media (min-width: 601px) { .masthead-copy { grid-template-columns: repeat(3, max-content); justify-content: start; gap: 10px 34px; } }
-.masthead-copy-item { display: flex; align-items: center; gap: 10px; min-width: 0; }
-.masthead-copy-label { font-size: 10.5px; letter-spacing: 1.6px; text-transform: uppercase; color: #7fa3c9; }
-.masthead-copy-item a { color: #dbe7f3; text-decoration: none; border-bottom: 1px solid #2a4560; padding-bottom: 1px; font-size: 13px; overflow-wrap: anywhere; }
-@media (max-width: 600px) {
-  .masthead-actions { gap: 8px; margin-bottom: 14px; }
-  .masthead-copy { gap: 8px; margin-bottom: 16px; }
-  .masthead-copy-item { flex-wrap: wrap; gap: 3px 10px; }
-  .masthead-copy-label { width: 100%; }
-  .masthead-copy-item a { font-size: 13px; }
-}
-
-/* Photo album on the Work page: mixed orientations, so the photos keep their own shape in a mosaic */
-.field-grid { columns: 2; column-gap: 16px; margin-top: 10px; }
-@media (min-width: 900px) { .field-grid { columns: 3; } }
-@media (max-width: 600px) { .field-grid { columns: 1; } }
-.field-item { break-inside: avoid; margin: 0 0 18px; }
-.field-shot { display: block; width: 100%; padding: 0; border: 1px solid var(--ds-hairline); border-radius: 8px; background: #fff; overflow: hidden; cursor: zoom-in; font: inherit; }
-.field-shot:hover { border-color: var(--ds-ink-2); }
-.field-shot:focus-visible { outline: 2px solid #2f7a6a; outline-offset: 2px; }
-.field-shot img { width: 100%; height: auto; display: block; }
-/* A tall photo is cropped to a sane height so one picture cannot take over the album */
-.field-item.is-tall .field-shot img { height: 560px; object-fit: cover; object-position: 50% 26%; }
-@media (max-width: 600px) { .field-item.is-tall .field-shot img { height: auto; object-fit: fill; } }
-.field-caption { font-size: 13px; line-height: 1.5; color: var(--ds-ink-2); margin-top: 8px; }
-
-/* Case notes: four short problem cards, design-C typography */
-.cases { margin: 4px 0 0; }
-.case { border-top: 1px solid var(--ds-hairline); padding: 18px 0 18px; }
-.case:last-child { border-bottom: 1px solid var(--ds-hairline); }
-.case-eyebrow { font-size: 10.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--ds-ink-2); }
-.case-title { font-family: Georgia, "Times New Roman", serif; font-size: 21px; line-height: 1.25; font-weight: 400; margin: 7px 0 8px; color: var(--ds-ink); }
-.case-body { font-size: 15px; line-height: 1.62; color: var(--ds-ink-2); margin: 0; max-width: 68ch; }
-@media (max-width: 600px) {
-  .case { padding: 16px 0; }
-  .case-title { font-size: 19px; }
-  .case-body { font-size: 14.5px; }
-}
-.masthead-line { font-family: Georgia, "Times New Roman", serif; font-size: 23px; line-height: 1.3; color: #dbe7f3; margin: 0 0 16px; max-width: 44ch; }
-@media (max-width: 600px) { .masthead-line { font-size: 18.5px; margin-bottom: 14px; } }
-
-/* Working with other disciplines: hub-and-spoke map, list underneath */
-.coord-svg { width: 100%; height: auto; display: block; margin: 8px 0 20px; }
-.coord-centre { display: none; }
-.coord-list { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 34px; }
-.coord-item { border-top: 1px solid var(--ds-hairline); padding-top: 10px; }
-.coord-name { font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase; color: var(--ds-ink); }
-.coord-note { font-size: 14.5px; line-height: 1.55; color: var(--ds-ink-2); margin-top: 5px; }
-@media (max-width: 700px) {
-  .coord-svg { display: none; }
-  .coord-centre { display: block; width: max-content; max-width: 100%; background: #0a1322; color: #eef4f8; border-radius: 999px; padding: 8px 14px; font-size: 11px; letter-spacing: 1.8px; margin: 4px 0 14px; }
-  .coord-list { grid-template-columns: 1fr; gap: 14px; }
-}
-
-/* Writing: one dated row per LinkedIn post, linked to the original */
-.writing { margin: 6px 0 0; }
-.post { border-top: 1px solid var(--ds-hairline); padding: 16px 0 18px; }
-.post:last-child { border-bottom: 1px solid var(--ds-hairline); }
-.post-date { font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase; color: var(--ds-ink-2); }
-.post-title { font-family: Georgia, "Times New Roman", serif; font-size: 20px; line-height: 1.28; font-weight: 400; margin: 6px 0 8px; color: var(--ds-ink); }
-.post-title a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--ds-hairline); }
-.post-summary { font-size: 14.5px; line-height: 1.55; color: var(--ds-ink-2); margin: 0 0 10px; max-width: 72ch; }
-.post-link { font-size: 13px; color: var(--ds-ink); text-decoration: underline; }
-
-/* Page heads for the Work and Notes pages */
-.page-head { margin: 4px 0 28px; }
-.page-kicker { font-size: 11px; letter-spacing: 2.4px; text-transform: uppercase; color: var(--ds-ink-2); }
-.page-title { font-family: Georgia, "Times New Roman", serif; font-size: 30px; font-weight: 400; line-height: 1.2; margin: 8px 0 10px; color: var(--ds-ink); }
-.page-lead { font-size: 15.5px; line-height: 1.6; color: var(--ds-ink-2); margin: 0; max-width: 62ch; }
-@media (max-width: 600px) { .page-title { font-size: 24px; } .page-lead { font-size: 14.5px; } }
-
-/* Engineering figures: HTML and CSS only, so every label stays readable on a phone */
-.fig { margin: 0 0 30px; border: 1px solid var(--ds-hairline); border-radius: 12px; padding: 18px; background: #fff; }
-.fig-head { display: block; margin-bottom: 14px; }
-.fig-title { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 20px; line-height: 1.25; color: var(--ds-ink); }
-.fig-lead { display: block; font-size: 13.5px; line-height: 1.5; color: var(--ds-ink-2); margin-top: 6px; }
-.fig-note { font-size: 12px; line-height: 1.5; color: var(--ds-ink-2); margin-top: 16px; border-top: 1px solid var(--ds-hairline); padding-top: 10px; }
-.fig-note a { color: var(--ds-ink); }
-
-.flow { list-style: none; margin: 0; padding: 0; }
-.flow-step { display: grid; grid-template-columns: 34px 1fr; grid-template-areas: "k t" "k d"; gap: 2px 10px; padding: 12px 0; border-top: 1px solid var(--ds-hairline); }
-.flow-step:first-child { border-top: 0; padding-top: 0; }
-.flow-k { grid-area: k; font-size: 11px; letter-spacing: 1.6px; color: #2f7a6a; padding-top: 3px; }
-.flow-t { grid-area: t; font-size: 15px; color: var(--ds-ink); }
-.flow-d { grid-area: d; font-size: 13.5px; line-height: 1.5; color: var(--ds-ink-2); }
-@media (min-width: 701px) {
-  .flow { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0 16px; }
-  .flow-step { grid-template-columns: 1fr; grid-template-areas: "k" "t" "d"; border-top: 0; border-left: 1px solid var(--ds-hairline); padding: 0 0 0 16px; }
-  .flow-step:first-child { border-left: 0; padding-left: 0; }
-}
-
-.fig-nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 16px; }
-.fig-num { border-top: 2px solid #0a1322; padding-top: 8px; }
-.fig-num .num { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 32px; line-height: 1; color: var(--ds-ink); }
-.fig-num .unit { font-size: 13px; color: #2f7a6a; margin-left: 2px; }
-.fig-num .cap { display: block; font-size: 12px; line-height: 1.4; color: var(--ds-ink-2); margin-top: 5px; }
-.fig-formula { font-family: Menlo, Consolas, monospace; font-size: 13px; line-height: 1.5; background: #f4f1ea; border-radius: 8px; padding: 10px 12px; margin: 0 0 16px; color: var(--ds-ink); overflow-x: auto; }
-
-.fig-cols { display: grid; gap: 18px; }
-@media (min-width: 701px) { .fig-cols { grid-template-columns: 1fr 1fr; } .fig-cols.is-three { grid-template-columns: repeat(3, 1fr); } }
-.fig-col-title { display: block; font-size: 10.5px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--ds-ink-2); margin-bottom: 8px; }
-.fig-list { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6; color: var(--ds-ink); }
-.fig-text { margin: 0; font-size: 14px; line-height: 1.6; color: var(--ds-ink-2); }
-.fig-line { margin: 14px 0 0; font-size: 14px; line-height: 1.6; color: var(--ds-ink-2); }
-
-.chain { display: grid; gap: 0; margin-bottom: 18px; }
-.chain-node { border: 1px solid var(--ds-hairline); border-radius: 10px; padding: 12px; text-align: center; background: #fff; }
-.chain-node .num { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 28px; line-height: 1; color: var(--ds-ink); }
-.chain-node .unit { font-size: 12px; color: #2f7a6a; }
-.chain-node .cap { display: block; font-size: 12px; color: #6b5c59; margin-top: 5px; }
-.chain-node.is-on { background: #0a1322; border-color: #0a1322; }
-.chain-node.is-on .num { color: #eef4f8; }
-.chain-node.is-on .cap { color: #a9c6e2; }
-.chain-node.is-on .unit { color: #7fc9b6; }
-.chain-link { position: relative; height: 22px; }
-.chain-link::after { content: "\2193"; position: absolute; left: 50%; top: 2px; transform: translateX(-50%); font-size: 13px; color: var(--ds-ink-2); }
-@media (min-width: 701px) {
-  .chain { grid-template-columns: 1fr 44px 1fr 44px 1fr; align-items: center; }
-  .chain-link { height: auto; align-self: stretch; }
-  .chain-link::after { content: "\2192"; left: 50%; top: 50%; transform: translate(-50%, -50%); }
-}
-
-.steps { list-style: none; margin: 0; padding: 0; }
-.step { display: grid; grid-template-columns: 40px 1fr; gap: 10px; padding: 10px 0; border-top: 1px solid var(--ds-hairline); }
-.step:first-child { border-top: 0; padding-top: 0; }
-.step-n { font-family: Georgia, "Times New Roman", serif; font-size: 16px; color: #2f7a6a; }
-.step-t { font-size: 14.5px; line-height: 1.5; color: var(--ds-ink); }
-
-.lanes { display: grid; gap: 14px; margin-bottom: 14px; }
-@media (min-width: 701px) { .lanes { grid-template-columns: 1fr 1fr; } }
-.lane { border: 1px solid var(--ds-hairline); border-radius: 10px; padding: 14px; }
-.lane-k { display: block; font-size: 11px; letter-spacing: 1.6px; text-transform: uppercase; color: #2f7a6a; margin-bottom: 8px; }
-
-.fig-band { display: grid; grid-template-columns: 1fr 1fr; border-radius: 8px; overflow: hidden; margin-top: 14px; font-size: 12.5px; }
-.fig-band-a { background: #0a1322; color: #eef4f8; padding: 10px 12px; }
-.fig-band-b { background: #f4f1ea; color: var(--ds-ink); padding: 10px 12px; }
-
-/* Nameplate: ten fields, three columns on a wide screen, stacked on a phone */
-.plate { border-top: 1px solid var(--ds-hairline); }
-.plate-row { display: grid; grid-template-columns: 1fr; gap: 2px 14px; padding: 10px 0; border-bottom: 1px solid var(--ds-hairline); }
-.plate-field { font-size: 14px; color: var(--ds-ink); }
-.plate-token { font-family: Menlo, Consolas, monospace; font-size: 12.5px; color: #2f7a6a; }
-.plate-decides { font-size: 13.5px; line-height: 1.5; color: var(--ds-ink-2); }
-@media (min-width: 701px) {
-  .plate-row { grid-template-columns: 210px 150px 1fr; align-items: baseline; }
-}
-
-/* Design notes: a filterable shelf of cover slides, one card per note */
-.note-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 10px; }
-.note-chip { appearance: none; border: 1px solid var(--ds-hairline); background: transparent; color: var(--ds-ink-2); border-radius: 999px; padding: 7px 13px; font-size: 12.5px; line-height: 1; cursor: pointer; font-family: inherit; min-height: 34px; }
-.note-chip:hover { color: var(--ds-ink); border-color: var(--ds-ink-2); }
-.note-chip.is-on { background: #0a1322; border-color: #0a1322; color: #eef4f8; }
-.note-chip:focus-visible { outline: 2px solid #2f7a6a; outline-offset: 2px; }
-.note-count { font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase; color: var(--ds-ink-2); margin: 0 0 16px; }
-.note-grid { display: grid; grid-template-columns: 1fr; gap: 22px 20px; }
-@media (min-width: 601px) { .note-grid { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 901px) { .note-grid { grid-template-columns: repeat(3, 1fr); } }
-.note { border-top: 1px solid var(--ds-hairline); padding-top: 14px; }
-.note-cover { display: block; width: 100%; padding: 0; border: 1px solid var(--ds-hairline); border-radius: 8px; overflow: hidden; background: #fff; aspect-ratio: 4 / 5; margin-bottom: 12px; cursor: zoom-in; font: inherit; }
-.note-cover:hover { border-color: var(--ds-ink-2); }
-.note-cover:focus-visible { outline: 2px solid #2f7a6a; outline-offset: 2px; }
-.note-cover img { width: 100%; height: 100%; object-fit: contain; display: block; }
-.note-series { font-size: 10px; letter-spacing: 1.6px; text-transform: uppercase; color: #2f7a6a; }
-.note-title { font-family: Georgia, "Times New Roman", serif; font-size: 18px; line-height: 1.28; font-weight: 400; color: var(--ds-ink); margin: 6px 0 7px; }
-.note-what { font-size: 13.5px; line-height: 1.55; color: var(--ds-ink-2); margin: 0 0 8px; }
-.note-meta { font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: var(--ds-ink-2); }
-@media (max-width: 600px) {
-  .note-grid { gap: 18px; }
-  .note-cover { aspect-ratio: 4 / 5; }
-  .note-title { font-size: 17px; }
-}
-
-/* Certificates: the image of each certificate above what it is for */
-.cert-grid { display: grid; grid-template-columns: 1fr; gap: 24px 22px; margin-top: 6px; }
-@media (min-width: 601px) { .cert-grid { grid-template-columns: 1fr 1fr; } }
-.cert { border-top: 1px solid var(--ds-hairline); padding-top: 14px; }
-.cert-shot { display: block; width: 100%; border: 1px solid var(--ds-hairline); border-radius: 8px; background: #fff; aspect-ratio: 4 / 3; padding: 6px; margin-bottom: 12px; cursor: zoom-in; font: inherit; }
-.cert-shot:hover { border-color: var(--ds-ink-2); }
-.cert-shot:focus-visible { outline: 2px solid #2f7a6a; outline-offset: 2px; }
-.cert-shot img { width: 100%; height: 100%; object-fit: contain; display: block; }
-.cert-issuer { font-size: 10px; letter-spacing: 1.6px; text-transform: uppercase; color: #2f7a6a; }
-.cert-title { font-family: Georgia, "Times New Roman", serif; font-size: 18px; line-height: 1.3; font-weight: 400; color: var(--ds-ink); margin: 6px 0 6px; }
-.cert-date { font-size: 12.5px; color: var(--ds-ink-2); }
-.cert-detail { font-size: 12px; color: var(--ds-ink-2); margin: 4px 0 0; }
-@media (max-width: 600px) {
-  .cert-shot { aspect-ratio: 4 / 3; }
-  .cert-title { font-size: 17px; }
-}
-</style>
 </head>
 <body>
-<main dir="auto" lang="en" class="file-card" data-width="fluid"><nav class="profile-nav" aria-label="File pages"><a href="index.html" aria-current="page">Profile</a><a href="work.html">Work</a><a href="notes.html">Notes</a><a href="writing.html">Writing</a><a href="certificates.html">Certificates</a></nav><div class="masthead"><div class="masthead-top"><img class="masthead-photo" src="assets/portrait-DXNP2BRR.jpg" alt="Portrait of Meysam Beyrami" width="200" height="200"/><div class="masthead-body"><div class="masthead-fact">Senior electrical design engineer</div><h1 class="masthead-name">Meysam Beyrami</h1><p class="masthead-line">I design for the people who build, operate and maintain it.</p><div class="masthead-actions"><a class="file-button is-pill" data-variant="primary" href="mailto:meysambeyrami92@gmail.com" target="_blank" rel="noopener noreferrer"><span>Email me</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18.25 15.25V5.75M18.25 5.75H8.75M18.25 5.75L6 18" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><a class="file-button is-pill" data-variant="secondary" href="https://www.linkedin.com/in/meysam-beyrami/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18.25 15.25V5.75M18.25 5.75H8.75M18.25 5.75L6 18" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><a class="file-button is-pill" data-variant="secondary" href="meysam-beyrami-cv-2027.pdf" download="meysam-beyrami-cv-2027.pdf"><span>CV (PDF)</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4.75v14.5M12 19.25 5.75 13M12 19.25l6.25-6.25" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div><div class="masthead-copy"><span class="masthead-copy-item"><span class="masthead-copy-label">Email</span><a href="mailto:meysambeyrami92@gmail.com">meysambeyrami92@gmail.com</a><span class="file-visually-hidden" role="status"></span></span></div><p class="masthead-intro">I am an electrical engineer with ten years in EPC and PMC projects across oil and gas, power and industry. I work on HV, MV and LV distribution: design, procurement and construction support, from single-line diagrams and power system studies to factory acceptance tests.</p><div class="masthead-chips"><span>Open to Europe</span><span>MV / LV distribution</span><span>ETAP</span></div></div></div><div class="hero-motion"><img class="poster-narrow" src="assets/hero-motion-sm-DDF43VDI.png" alt="" aria-hidden="true"/><img class="poster-wide" src="assets/hero-motion-RDVN2OJI.png" alt="The plant energised: an electron has run from the gas, solar and wind sources through the transformer, switchgear and local control panel to the explosion-proof motor, with the earthing grid lit below."/><svg viewBox="0 60 1120 520" role="img" aria-label="Animation of an electron running from a gas, solar and wind plant through the transformer, switchgear and local control panel to an explosion-proof motor and a lighting tower, while lightning strikes the mast and its current goes down to the earth grid."></svg></div><p class="masthead-cap">Electron path: generation, step-up transformer, MV switchgear, local control, cable tray to the Ex motor, lighting tower, with lightning protection and the earthing grid.</p></div><section class="file-group" aria-labelledby=":Ra:"><h2 id=":Ra:" class="file-group-label">At a glance</h2><dl class="file-facts"><div><dt>Experience</dt><dd><bdi>Ten years, EPC and PMC</bdi></dd></div><div><dt>Current role</dt><dd><bdi>Senior Electrical Engineer, Tarh Andishan</bdi></dd></div><div><dt>Availability</dt><dd><bdi>Open to relocation within Europe, frequent site travel</bdi></dd></div><div><dt>Languages</dt><dd><bdi>Persian (native), English (B2), Dutch (A1)</bdi></dd></div></dl></section><section class="file-group" aria-labelledby=":Re:"><h2 id=":Re:" class="file-group-heading">Experience</h2><div class="file-rows"><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">Senior Electrical Engineer</span><span class="file-row-detail">Tarh Andishan Consulting Engineering, Tehran. Electrical Discipline Lead on large EPC and PMC projects, guiding a team of five engineers. Electrical design for MV systems up to 33 kV and LV switchgear, MCCs, 20 kV transformers, diesel generators, UPS and DC systems. Material requisitions, technical bid evaluations and vendor documents, factory acceptance tests, and engineering support through construction, including more than 100 technical queries.</span></div><bdi class="file-row-value">Oct 2020 – present</bdi></div></div><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">Electrical Supervisor (part-time)</span><span class="file-row-detail">Tehran Construction Engineering Organization. Supervised LV electrical installations on residential and commercial projects and developed systems for those buildings, improving installation efficiency by 20% through workforce and material scheduling.</span></div><bdi class="file-row-value">Oct 2018 – present</bdi></div></div><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">Electrical Designer</span><span class="file-row-detail">ELEC Design. Lighting calculations, cable riser designs, CCTV and fire and gas systems, and electrical layouts, cutting energy use by 10% through lighting and distribution changes.</span></div><bdi class="file-row-value">Jan 2017 – Sep 2018</bdi></div></div><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">Adjunct Professor (part-time)</span><span class="file-row-detail">Shahid Rajaee Teacher Training University. Taught basic electrical engineering to undergraduates and wrote the course materials and lab exercises.</span></div><bdi class="file-row-value">Sep 2023 – Feb 2024</bdi></div></div></div></section><section class="file-group" aria-labelledby=":Ri:"><h2 id=":Ri:" class="file-group-heading">Selected projects</h2><div class="file-rows"><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">Gas Compressor Station #2, 7th Gas Pipeline KM.239</span><span class="file-row-detail">FEED, greenfield. Four turbo compressors, power management system, 20/0.4 kV transformers, gas generators, LV and MV switchgear, UPS, lighting and grounding.</span></div></div></div><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">Chabahar Methanol Terminal and Tank Farm</span><span class="file-row-detail">PMC, greenfield, 272,000 m³. 10 km of 20 kV transmission line, 2×10 MVA and 2×2 MVA transformers, cathodic protection transformers, 60 kVA UPS, LV and MV switchgear.</span></div></div></div><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">Minab–Sirik–Kuh Mobarak 42&quot; Gas Transfer Pipeline</span><span class="file-row-detail">EPC, greenfield. Transmission line, transformers, LV and MV switchgear, UPS, RTU solar backup, earthing, lightning protection and lighting.</span></div></div></div><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">5 MW Solar PV Plant</span><span class="file-row-detail">Basic design, greenfield. Utility-scale PV plant: array layout, inverters, MV collection and the grid connection.</span></div></div></div><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">South Pars and Ilam Refineries, Quantity and Qualitative Measurement System</span><span class="file-row-detail">Basic design, brownfield. Metering and measurement system for the refinery streams.</span></div></div></div><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">Changuleh Oil Field Development, Surface Facilities</span><span class="file-row-detail">Basic design, brownfield. Surface facilities for the oil field development.</span></div></div></div></div></section><section class="file-group" aria-labelledby=":Rm:"><h2 id=":Rm:" class="file-group-heading">Case notes</h2><div class="file-text"><p class="file-p">Five problems from the projects above, written without client names.</p></div><div class="cases"><article class="case"><div class="case-eyebrow">01 · Brownfield oil and gas</div><h3 class="case-title">A site with no documents</h3><p class="case-body">We worked on an old brownfield oil and gas site that had no engineering documents. We surveyed all of the equipment and prepared the as-built drawings, and drew the existing switchboard single-line diagrams.</p></article><article class="case"><div class="case-eyebrow">02 · Design change mid-project</div><h3 class="case-title">The compressor changed after design had started</h3><p class="case-body">The compressor type was changed while the project was under way, so all of the related documents had to be revised. We revised them and managed the schedule to get it done.</p></article><article class="case"><div class="case-eyebrow">03 · Largest project, high fault level</div><h3 class="case-title">Bringing a very high fault level down</h3><p class="case-body">The largest project I have worked on came to about 80 MW in total, with a very high short-circuit level. We brought it down using several methods and compared the options in a techno-economic study. Working at 400/33, 33/11, 33/6 and 33/0.4 kV made the load currents smaller, which meant cheaper cables and far less cabling across the plant.</p></article><article class="case"><div class="case-eyebrow">04 · Construction support</div><h3 class="case-title">Cable routes that collide with what is buried</h3><p class="case-body">On site there were many technical queries, for example cable routes conflicting with underground services and with instrumentation routes. We answered them as they came and resolved the conflicts.</p></article><article class="case"><div class="case-eyebrow">05 · Hazardous area layout</div><h3 class="case-title">A panel placed where it need not be explosion-proof</h3><p class="case-body">We placed items such as the welding sockets in the right positions and put the panel in a suitable safe area, so no explosion-proof equipment was needed. An Ex d enclosure has many bolts, and restoring its Ex integrity after opening it can be an issue for the people who operate and maintain it.</p></article></div></section><section class="file-group" aria-labelledby=":Rq:"><h2 id=":Rq:" class="file-group-heading">What I work on</h2><ul class="file-bullets"><li>MV and LV power distribution: single-line diagrams, load lists, cable sizing and routing, tray layouts</li><li>Earthing and lightning protection, and ATEX hazardous area compliance</li><li>Power system studies in ETAP: load flow, short circuit and motor starting</li><li>DC systems, UPS and battery sizing, and transformer, diesel generator and capacitor bank sizing</li><li>Specifications, design criteria, data sheets and material take-offs</li><li>Procurement: material requisitions, technical bid evaluations, vendor documents, FAT</li><li>HAZOP and HAZID participation on multidisciplinary EPC projects</li><li>Electrical package management from design to commissioning: material requisitions, technical bid evaluations, kick-off and pre-inspection meetings, FAT and SAT, site clarifications</li><li>Tender and FEED documentation</li></ul></section><section class="file-group" aria-labelledby=":Ru:"><h2 id=":Ru:" class="file-group-heading">Working with other disciplines</h2><div class="file-text"><p class="file-p">Electrical sits in the middle of the other disciplines on a plant. These are the exchanges I handle.</p></div><svg class="coord-svg" viewBox="0 0 1120 570" role="img" aria-label="Electrical at the centre, connected to process, mechanical rotating and packages, piping, the pipeline unit, architecture, civil, structural, HVAC, safety, instrumentation and telecom"><g><line x1="560" y1="285" x2="560" y2="85" stroke="#d9d3c9" stroke-width="1"></line><circle cx="560" cy="85" r="4.5" fill="#2f7a6a"></circle><text x="560" y="67" text-anchor="middle" fill="#4a443c" font-size="13" letter-spacing="1.3">PROCESS</text></g><g><line x1="560" y1="285" x2="710" y2="111.79491924311228" stroke="#d9d3c9" stroke-width="1"></line><circle cx="710" cy="111.79491924311228" r="4.5" fill="#2f7a6a"></circle><text x="722" y="115.79491924311228" text-anchor="start" fill="#4a443c" font-size="13" letter-spacing="1.3">MECHANICAL (FIXED)</text></g><g><line x1="560" y1="285" x2="819.8076211353316" y2="185" stroke="#d9d3c9" stroke-width="1"></line><circle cx="819.8076211353316" cy="185" r="4.5" fill="#2f7a6a"></circle><text x="831.8076211353316" y="189" text-anchor="start" fill="#4a443c" font-size="13" letter-spacing="1.3">MECHANICAL (ROTATING)</text></g><g><line x1="560" y1="285" x2="860" y2="285" stroke="#d9d3c9" stroke-width="1"></line><circle cx="860" cy="285" r="4.5" fill="#2f7a6a"></circle><text x="872" y="289" text-anchor="start" fill="#4a443c" font-size="13" letter-spacing="1.3">PIPING</text></g><g><line x1="560" y1="285" x2="819.8076211353316" y2="385" stroke="#d9d3c9" stroke-width="1"></line><circle cx="819.8076211353316" cy="385" r="4.5" fill="#2f7a6a"></circle><text x="831.8076211353316" y="389" text-anchor="start" fill="#4a443c" font-size="13" letter-spacing="1.3">PIPELINE UNIT</text></g><g><line x1="560" y1="285" x2="710" y2="458.2050807568877" stroke="#d9d3c9" stroke-width="1"></line><circle cx="710" cy="458.2050807568877" r="4.5" fill="#2f7a6a"></circle><text x="722" y="462.2050807568877" text-anchor="start" fill="#4a443c" font-size="13" letter-spacing="1.3">ARCHITECTURE</text></g><g><line x1="560" y1="285" x2="560" y2="485" stroke="#d9d3c9" stroke-width="1"></line><circle cx="560" cy="485" r="4.5" fill="#2f7a6a"></circle><text x="560" y="511" text-anchor="middle" fill="#4a443c" font-size="13" letter-spacing="1.3">CIVIL</text></g><g><line x1="560" y1="285" x2="410.00000000000006" y2="458.20508075688775" stroke="#d9d3c9" stroke-width="1"></line><circle cx="410.00000000000006" cy="458.20508075688775" r="4.5" fill="#2f7a6a"></circle><text x="398.00000000000006" y="462.20508075688775" text-anchor="end" fill="#4a443c" font-size="13" letter-spacing="1.3">STRUCTURAL</text></g><g><line x1="560" y1="285" x2="300.1923788646684" y2="385" stroke="#d9d3c9" stroke-width="1"></line><circle cx="300.1923788646684" cy="385" r="4.5" fill="#2f7a6a"></circle><text x="288.1923788646684" y="389" text-anchor="end" fill="#4a443c" font-size="13" letter-spacing="1.3">HVAC</text></g><g><line x1="560" y1="285" x2="260" y2="285" stroke="#d9d3c9" stroke-width="1"></line><circle cx="260" cy="285" r="4.5" fill="#2f7a6a"></circle><text x="248" y="289" text-anchor="end" fill="#4a443c" font-size="13" letter-spacing="1.3">SAFETY</text></g><g><line x1="560" y1="285" x2="300.1923788646684" y2="184.99999999999997" stroke="#d9d3c9" stroke-width="1"></line><circle cx="300.1923788646684" cy="184.99999999999997" r="4.5" fill="#2f7a6a"></circle><text x="288.1923788646684" y="188.99999999999997" text-anchor="end" fill="#4a443c" font-size="13" letter-spacing="1.3">INSTRUMENTATION</text></g><g><line x1="560" y1="285" x2="409.9999999999999" y2="111.7949192431123" stroke="#d9d3c9" stroke-width="1"></line><circle cx="409.9999999999999" cy="111.7949192431123" r="4.5" fill="#2f7a6a"></circle><text x="397.9999999999999" y="115.7949192431123" text-anchor="end" fill="#4a443c" font-size="13" letter-spacing="1.3">TELECOM</text></g><rect x="456" y="253" width="208" height="64" rx="10" fill="#0a1322"></rect><text x="560" y="291" text-anchor="middle" fill="#eef4f8" font-size="15" letter-spacing="2.4">ELECTRICAL</text></svg><div class="coord-centre">Electrical at the centre</div><div class="coord-list"><div class="coord-item"><div class="coord-name">Process</div><div class="coord-note">I take the load list, and for each load whether it is normal or emergency and whether it needs a VFD.</div></div><div class="coord-item"><div class="coord-name">Mechanical (fixed)</div><div class="coord-note">With the package engineer I agree the scope of work, whether the panel comes with the package, how the load is defined inside the package, and the total package demand.</div></div><div class="coord-item"><div class="coord-name">Mechanical (rotating)</div><div class="coord-note">The electric motors are matched with the pumps.</div></div><div class="coord-item"><div class="coord-name">Piping</div><div class="coord-note">Piping produces the plot plan. I locate the electrical equipment on it, and the substation position is agreed with piping.</div></div><div class="coord-item"><div class="coord-name">Pipeline unit</div><div class="coord-note">I take their information, and where cathodic protection is needed I provide its power supply.</div></div><div class="coord-item"><div class="coord-name">Architecture</div><div class="coord-note">Not only the substation building: we agree the openings of the buildings too, and I take the ceiling type to choose the luminaire. A false ceiling means it is not surface-mounted.</div></div><div class="coord-item"><div class="coord-name">Civil</div><div class="coord-note">I give the cable routes to civil to check against the plot plan.</div></div><div class="coord-item"><div class="coord-name">Structural</div><div class="coord-note">I give equipment dimensions and weights to structural for the foundations.</div></div><div class="coord-item"><div class="coord-name">HVAC</div><div class="coord-note">Little back-and-forth: I give the heat dissipation of the electrical rooms, and the cooling units go on my load list.</div></div><div class="coord-item"><div class="coord-name">Safety</div><div class="coord-note">I take the hazard source list and the area classification, and select the Ex equipment to match. I also place emergency lighting on the escape routes.</div></div><div class="coord-item"><div class="coord-name">Instrumentation</div><div class="coord-note">I take instrument loads to size the UPS, and instrument routes so nothing clashes. Power cables induce noise, so the two are kept apart.</div></div><div class="coord-item"><div class="coord-name">Telecom</div><div class="coord-note">I supply power to the telecom equipment.</div></div></div></section><section class="file-group" aria-labelledby=":R12:"><h2 id=":R12:" class="file-group-heading">Tools</h2><dl class="file-facts"><div><dt>Analysis and design</dt><dd><bdi>ETAP, DIgSILENT, CYMGRD, PVsyst, Saft Basics</bdi></dd></div><div><dt>Drafting and modelling</dt><dd><bdi>AutoCAD, EPLAN P8 and Pro Panel, Navisworks, Visio</bdi></dd></div><div><dt>Lighting</dt><dd><bdi>DIALux</bdi></dd></div><div><dt>Other</dt><dd><bdi>MATLAB, Word, Excel, PowerPoint</bdi></dd></div></dl></section><section class="file-group" aria-labelledby=":R16:"><h2 id=":R16:" class="file-group-heading">Education</h2><div class="file-rows"><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">MSc Electrical Engineering, Power Systems</span><span class="file-row-detail">Azad University, Tehran. GPA 19.5/20</span></div><bdi class="file-row-value">2015 – 2017</bdi></div></div><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">BSc Electrical Engineering, Power</span><span class="file-row-detail">Shahid Rajaee University, Tehran. GPA 16/20</span></div><bdi class="file-row-value">2010 – 2014</bdi></div></div></div><p class="file-caption">Ranked 1st in Power Systems Engineering, Azad University, 2017.</p></section><section class="file-group" aria-labelledby=":R1a:"><h2 id=":R1a:" class="file-group-heading">Training</h2><ul class="file-bullets"><li>Lighting calculation and DIALux, Mazinoor Institute (DIALux Trainer Network)</li><li>Power system analysis with ETAP, Faradars</li><li>EPLAN P8 and EPLAN Pro Panel, Eplan Center</li><li>Building electrical training course, Tehran Institute of Technology</li><li>AutoCAD 2D drafting, Faradars</li></ul></section><section class="file-group" aria-labelledby=":R1e:"><h2 id=":R1e:" class="file-group-heading">Publication</h2><div class="file-text"><p class="file-p">M. Beyrami, S. Naghdalian and M. Hosseini Aliabadi, “Probabilistic multiobjective reconfiguration considering the optimal location of shunt capacitors and distributed generation in distribution networks”, <em>International Transactions on Electrical Energy Systems</em>, 2021.</p></div></section><section class="file-group" aria-labelledby=":R1i:"><h2 id=":R1i:" class="file-group-heading">Contact</h2><dl class="file-facts"><div><dt>Email</dt><dd><bdi>meysambeyrami92@gmail.com</bdi></dd></div><div><dt>LinkedIn</dt><dd><bdi>linkedin.com/in/meysam-beyrami</bdi></dd></div></dl><div class="file-text"><p class="file-p">Email <a class="file-link" href="mailto:meysambeyrami92@gmail.com" target="_blank" rel="noopener noreferrer">meysambeyrami92@gmail.com</a> or connect on <a class="file-link" href="https://www.linkedin.com/in/meysam-beyrami/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p></div></section><footer class="file-closing">Last updated 29 December 2026.</footer></main>
-<script type="module">import { mountScene } from './assets/hero-motion.js';
-const box = document.querySelector('.hero-motion');
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+<header class="hp" aria-label="Introduction">
+  <div class="hp-scene" aria-hidden="true">
+    <div class="hp-layer"><div class="hp-drift">
+      <img src="assets/hero-plant-desktop.webp" alt="">
+      <svg class="hp-ov" viewBox="0 0 1672 1061" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="hp-rt"><path class="hp-rt-glow" d="M470 470 L700 500 L860 520 L1010 545 L1180 570 L1330 610 L1460 660 L1590 720 L1640 770" style="stroke-width:16.5"/><path class="hp-rt-core" d="M470 470 L700 500 L860 520 L1010 545 L1180 570 L1330 610 L1460 660 L1590 720 L1640 770" style="stroke-width:3.0;animation-delay:0.00s"/></g><g class="hp-rt"><path class="hp-rt-glow" d="M1180 570 L1210 630 L1196 690" style="stroke-width:16.5"/><path class="hp-rt-core" d="M1180 570 L1210 630 L1196 690" style="stroke-width:3.0;animation-delay:0.90s"/></g><g class="hp-st"><path class="hp-st-glow" d="M326 6 L352 60 L344 66 L368 130 L362 136 L374 183"/><path class="hp-st-core" d="M326 6 L352 60 L344 66 L368 130 L362 136 L374 183"/><path class="hp-st-fork" d="M348 40 L332 74"/><path class="hp-st-down" d="M374 183 V420" pathLength="1"/><path class="hp-st-grade" d="M374 420 L430 626" pathLength="1"/><g class="hp-eg"><ellipse class="hp-eg-pool" cx="430" cy="626" rx="135" ry="17"/><path class="hp-eg-line" d="M327 612 L473 622 M357 621 L503 631 M387 630 L533 640 M342 612 L414 633 M394 615 L466 637 M446 619 L518 640"/><path class="hp-eg-rod" d="M321 610 v7"/><path class="hp-eg-rod" d="M467 620 v7"/><path class="hp-eg-rod" d="M393 632 v7"/><path class="hp-eg-rod" d="M539 642 v7"/><ellipse class="hp-eg-ring" cx="430" cy="626" rx="114" ry="13"/><ellipse class="hp-eg-ring hp-eg-ring2" cx="430" cy="626" rx="114" ry="13"/></g></g><circle class="hp-node" cx="520" cy="430" r="8" style="animation-delay:0.00s"/><circle class="hp-node" cx="610" cy="434" r="8" style="animation-delay:0.70s"/><circle class="hp-node" cx="770" cy="470" r="7" style="animation-delay:1.40s"/><circle class="hp-node" cx="1010" cy="540" r="7" style="animation-delay:2.10s"/></svg>
+    </div></div>
+    <div class="hp-flash"></div>
+  </div>
+  <div class="hp-veil" aria-hidden="true"></div>
+  <div class="hp-bar">
+    <a class="hp-mark" href="index.html" aria-label="Meysam Beyrami, home">MB</a>
+    <a class="hp-brand" href="index.html">Meysam Beyrami<span>Senior electrical design engineer</span></a>
+    <nav class="hp-nav" aria-label="Pages"><a href="index.html">Profile</a><a href="work.html">Portfolio</a><a href="writing.html">Writing</a><a href="certificates.html">Certificates</a></nav>
+    <a class="hp-btn hp-btn--ghost hp-email" href="mailto:meysambeyrami92@gmail.com">Email me</a>
+    <a class="hp-btn hp-btn--lime hp-cv" href="meysam-beyrami-cv-2027.pdf" download>CV (PDF)</a>
+  </div>
+  <figure class="hp-portrait"><img src="assets/portrait-DXNP2BRR.jpg" alt="Portrait of Meysam Beyrami" width="560" height="560"/></figure>
+  <div class="hp-stage">
+    <span class="hp-pill"><i></i>Open to Europe</span>
+    <h1 class="hp-h1">Power systems,<br>engineered to <em>run</em>.</h1>
+    <p class="hp-sub">Ten years in EPC and PMC projects across oil and gas, power and industry. I design for the people who build, operate and maintain it.</p>
+    <div class="hp-cta">
+      <a class="hp-btn hp-btn--lime hp-btn--lg" href="work.html">See the work</a>
+      <a class="hp-btn hp-btn--ghost hp-btn--lg" href="#s3">Selected projects</a>
+    </div>
+  </div>
+  <div class="hp-facts">
+    <div class="hp-card">
+      <h2>What I work on</h2>
+      <ol>
+        <li><b>01</b><span>MV and LV power distribution: single-line diagrams, load lists, cable sizing and routing.</span></li>
+        <li><b>02</b><span>Earthing and lightning protection, and ATEX hazardous area compliance.</span></li>
+        <li><b>03</b><span>Power system studies in ETAP: load flow, short circuit and motor starting.</span></li>
+        <li><b>04</b><span>Substation and switchgear design, from 132 kV down to 0.4 kV.</span></li>
+      </ol>
+    </div>
+    <p class="hp-cap">Site shown: 132 kV intake with surge arresters, the protection masts, the step-down transformers, the switchgear building cut away to show the switchboards inside, the MCC, the outdoor panel out in the yard, and cable trays carrying the feeders to the motors and pumps. A strike lands on a protection mast tip and runs down to the earthing.</p>
+  </div>
+</header>
+<div class="shell shell--story">
+  <aside class="rail rail--story">
+  <details class="rail-sections">
+    <summary>On this page</summary>
+    <ol>
+      <li><a href="#s1">At a glance</a></li>
+      <li><a href="#s2">Experience</a></li>
+      <li><a href="#s3">Selected projects</a></li>
+      <li><a href="#s4">Case notes</a></li>
+      <li><a href="#s5">What I work on</a></li>
+      <li><a href="#s6">Working with other disciplines</a></li>
+      <li><a href="#s7">Tools</a></li>
+      <li><a href="#s8">Education</a></li>
+      <li><a href="#s9">Training</a></li>
+      <li><a href="#s10">Publication</a></li>
+      <li><a href="#s11">Contact</a></li>
+    </ol>
+  </details>
+  <aside class="story story--column" aria-label="Electron path, generation to lighting">
+  <div class="story-step is-on">
+    <div class="story-head"><span class="story-name">Electron path</span><span class="story-n">Generation to load</span></div>
+    <div class="col-scene" data-column>
+      <svg viewBox="0 0 460 1260" role="img" aria-label="Vertical electrical path: a lightning protection mast and its earthing grid, generation from gas, solar and wind, step-up transformer, MV switchgear, local control panel, cable tray, Ex motor and lighting tower. The path lights up one stage at a time as the page is scrolled, and a strike on the mast runs down to the earth rods."></svg>
+    </div>
+    <p class="story-cap" data-column-stage>01 &middot; Lightning protection and earthing</p>
+  </div>
+</aside>
+  <div class="rail-contact">
+    <a href="mailto:meysambeyrami92@gmail.com">meysambeyrami92@gmail.com</a>
+    <a href="https://www.linkedin.com/in/meysam-beyrami/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="meysam-beyrami-cv-2027.pdf" download>CV (PDF)</a>
+  </div>
+</aside>
+  <main id="main" class="page">
+<section class="file-group" aria-labelledby=":Ra:"><h2 id="s1" class="file-group-label">At a glance</h2><dl class="file-facts"><div><dt>Experience</dt><dd><bdi>Ten years, EPC and PMC</bdi></dd></div><div><dt>Current role</dt><dd><bdi>Senior Electrical Engineer, Tarh Andishan</bdi></dd></div><div><dt>Availability</dt><dd><bdi>Open to relocation within Europe, frequent site travel</bdi></dd></div><div><dt>Languages</dt><dd><bdi>Persian (native), English (B2), Dutch (A1)</bdi></dd></div></dl></section><section class="file-group" aria-labelledby=":Re:"><h2 id="s2" class="file-group-heading">Experience</h2><div class="file-rows"><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">Senior Electrical Engineer</span><span class="file-row-detail">Tarh Andishan Consulting Engineering, Tehran. Electrical Discipline Lead on large EPC and PMC projects, guiding a team of five engineers. Electrical design for MV systems up to 33 kV and LV switchgear, MCCs, 20 kV transformers, diesel generators, UPS and DC systems. Material requisitions, technical bid evaluations and vendor documents, factory acceptance tests, and engineering support through construction, including more than 100 technical queries.</span></div><bdi class="file-row-value">Oct 2020 – present</bdi></div></div><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">Electrical Supervisor (part-time)</span><span class="file-row-detail">Tehran Construction Engineering Organization. Supervised LV electrical installations on residential and commercial projects and developed systems for those buildings, improving installation efficiency by 20% through workforce and material scheduling.</span></div><bdi class="file-row-value">Oct 2018 – present</bdi></div></div><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">Electrical Designer</span><span class="file-row-detail">ELEC Design. Lighting calculations, cable riser designs, CCTV and fire and gas systems, and electrical layouts, cutting energy use by 10% through lighting and distribution changes.</span></div><bdi class="file-row-value">Jan 2017 – Sep 2018</bdi></div></div><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">Adjunct Professor (part-time)</span><span class="file-row-detail">Shahid Rajaee Teacher Training University. Taught basic electrical engineering to undergraduates and wrote the course materials and lab exercises.</span></div><bdi class="file-row-value">Sep 2023 – Feb 2024</bdi></div></div></div></section><section class="file-group" aria-labelledby=":Ri:"><h2 id="s3" class="file-group-heading">Selected projects</h2><div class="catalogue">
+<article class="cat-plate">
+  <div class="cat-top"><span class="cat-no">01</span></div>
+  <h3 class="cat-title">Gas Compressor Station #2, 7th Gas Pipeline KM.239</h3>
+  <p class="cat-scope">FEED, greenfield</p>
+  <p class="cat-note">Four turbo compressors, power management system, <bdi class="cat-fig">20/0.4&nbsp;kV</bdi> transformers, gas generators, LV and MV switchgear, UPS, lighting and grounding.</p>
+</article>
+<article class="cat-plate">
+  <div class="cat-top"><span class="cat-no">02</span></div>
+  <h3 class="cat-title">Chabahar Methanol Terminal and Tank Farm</h3>
+  <p class="cat-scope">PMC, greenfield, <bdi class="cat-fig">272,000&nbsp;m³</bdi></p>
+  <p class="cat-note"><bdi class="cat-fig">10&nbsp;km</bdi> of <bdi class="cat-fig">20&nbsp;kV</bdi> transmission line, <bdi class="cat-fig">2×10&nbsp;MVA</bdi> and <bdi class="cat-fig">2×2&nbsp;MVA</bdi> transformers, cathodic protection transformers, <bdi class="cat-fig">60&nbsp;kVA</bdi> UPS, LV and MV switchgear.</p>
+</article>
+<article class="cat-plate">
+  <div class="cat-top"><span class="cat-no">03</span></div>
+  <h3 class="cat-title">Minab–Sirik–Kuh Mobarak 42&quot; Gas Transfer Pipeline</h3>
+  <p class="cat-scope">EPC, greenfield</p>
+  <p class="cat-note">Transmission line, transformers, LV and MV switchgear, UPS, RTU solar backup, earthing, lightning protection and lighting.</p>
+</article>
+<article class="cat-plate">
+  <div class="cat-top"><span class="cat-no">04</span></div>
+  <h3 class="cat-title">5 MW Solar PV Plant</h3>
+  <p class="cat-scope">Basic design, greenfield</p>
+  <p class="cat-note">Utility-scale PV plant: array layout, inverters, MV collection and the grid connection.</p>
+</article>
+<article class="cat-plate">
+  <div class="cat-top"><span class="cat-no">05</span></div>
+  <h3 class="cat-title">South Pars and Ilam Refineries, Quantity and Qualitative Measurement System</h3>
+  <p class="cat-scope">Basic design, brownfield</p>
+  <p class="cat-note">Metering and measurement system for the refinery streams.</p>
+</article>
+<article class="cat-plate">
+  <div class="cat-top"><span class="cat-no">06</span></div>
+  <h3 class="cat-title">Changuleh Oil Field Development, Surface Facilities</h3>
+  <p class="cat-scope">Basic design, brownfield</p>
+  <p class="cat-note">Surface facilities for the oil field development.</p>
+</article>
+</div></section>
+<section class="file-group" aria-labelledby=":Rm:"><h2 id="s4" class="file-group-heading">Case notes</h2><div class="file-text"><p class="file-p">Five problems from the projects above, written without client names.</p></div><div class="cases"><article class="case"><div class="case-eyebrow">01 · Brownfield oil and gas</div><h3 class="case-title">A site with no documents</h3><p class="case-body">We worked on an old brownfield oil and gas site that had no engineering documents. We surveyed all of the equipment and prepared the as-built drawings, and drew the existing switchboard single-line diagrams.</p></article><article class="case"><div class="case-eyebrow">02 · Design change mid-project</div><h3 class="case-title">The compressor changed after design had started</h3><p class="case-body">The compressor type was changed while the project was under way, so all of the related documents had to be revised. We revised them and managed the schedule to get it done.</p></article><article class="case"><div class="case-eyebrow">03 · Largest project, high fault level</div><h3 class="case-title">Bringing a very high fault level down</h3><p class="case-body">The largest project I have worked on came to about 80 MW in total, with a very high short-circuit level. We brought it down using several methods and compared the options in a techno-economic study. Working at 400/33, 33/11, 33/6 and 33/0.4 kV made the load currents smaller, which meant cheaper cables and far less cabling across the plant.</p></article><article class="case"><div class="case-eyebrow">04 · Construction support</div><h3 class="case-title">Cable routes that collide with what is buried</h3><p class="case-body">On site there were many technical queries, for example cable routes conflicting with underground services and with instrumentation routes. We answered them as they came and resolved the conflicts.</p></article><article class="case"><div class="case-eyebrow">05 · Hazardous area layout</div><h3 class="case-title">A panel placed where it need not be explosion-proof</h3><p class="case-body">We placed items such as the welding sockets in the right positions and put the panel in a suitable safe area, so no explosion-proof equipment was needed. An Ex d enclosure has many bolts, and restoring its Ex integrity after opening it can be an issue for the people who operate and maintain it.</p></article></div></section>
+<section class="file-group" aria-labelledby=":Rq:"><h2 id="s5" class="file-group-heading">What I work on</h2><ul class="file-bullets"><li>MV and LV power distribution: single-line diagrams, load lists, cable sizing and routing, tray layouts</li><li>Earthing and lightning protection, and ATEX hazardous area compliance</li><li>Power system studies in ETAP: load flow, short circuit and motor starting</li><li>DC systems, UPS and battery sizing, and transformer, diesel generator and capacitor bank sizing</li><li>Specifications, design criteria, data sheets and material take-offs</li><li>Procurement: material requisitions, technical bid evaluations, vendor documents, FAT</li><li>HAZOP and HAZID participation on multidisciplinary EPC projects</li><li>Electrical package management from design to commissioning: material requisitions, technical bid evaluations, kick-off and pre-inspection meetings, FAT and SAT, site clarifications</li><li>Tender and FEED documentation</li></ul></section>
+<section class="file-group" aria-labelledby=":Ru:"><h2 id="s6" class="file-group-heading">Working with other disciplines</h2><div class="file-text"><p class="file-p">Electrical sits in the middle of the other disciplines on a plant. These are the exchanges I handle.</p></div><svg class="coord-svg" viewBox="0 0 1120 570" role="img" aria-label="Electrical at the centre, connected to process, mechanical rotating and packages, piping, the pipeline unit, architecture, civil, structural, HVAC, safety, instrumentation and telecom"><g><line x1="560" y1="285" x2="560" y2="85" stroke="#d9d3c9" stroke-width="1"></line><circle cx="560" cy="85" r="4.5" fill="#2f7a6a"></circle><text x="560" y="67" text-anchor="middle" fill="#4a443c" font-size="13" letter-spacing="1.3">PROCESS</text></g><g><line x1="560" y1="285" x2="710" y2="111.79491924311228" stroke="#d9d3c9" stroke-width="1"></line><circle cx="710" cy="111.79491924311228" r="4.5" fill="#2f7a6a"></circle><text x="722" y="115.79491924311228" text-anchor="start" fill="#4a443c" font-size="13" letter-spacing="1.3">MECHANICAL (FIXED)</text></g><g><line x1="560" y1="285" x2="819.8076211353316" y2="185" stroke="#d9d3c9" stroke-width="1"></line><circle cx="819.8076211353316" cy="185" r="4.5" fill="#2f7a6a"></circle><text x="831.8076211353316" y="189" text-anchor="start" fill="#4a443c" font-size="13" letter-spacing="1.3">MECHANICAL (ROTATING)</text></g><g><line x1="560" y1="285" x2="860" y2="285" stroke="#d9d3c9" stroke-width="1"></line><circle cx="860" cy="285" r="4.5" fill="#2f7a6a"></circle><text x="872" y="289" text-anchor="start" fill="#4a443c" font-size="13" letter-spacing="1.3">PIPING</text></g><g><line x1="560" y1="285" x2="819.8076211353316" y2="385" stroke="#d9d3c9" stroke-width="1"></line><circle cx="819.8076211353316" cy="385" r="4.5" fill="#2f7a6a"></circle><text x="831.8076211353316" y="389" text-anchor="start" fill="#4a443c" font-size="13" letter-spacing="1.3">PIPELINE UNIT</text></g><g><line x1="560" y1="285" x2="710" y2="458.2050807568877" stroke="#d9d3c9" stroke-width="1"></line><circle cx="710" cy="458.2050807568877" r="4.5" fill="#2f7a6a"></circle><text x="722" y="462.2050807568877" text-anchor="start" fill="#4a443c" font-size="13" letter-spacing="1.3">ARCHITECTURE</text></g><g><line x1="560" y1="285" x2="560" y2="485" stroke="#d9d3c9" stroke-width="1"></line><circle cx="560" cy="485" r="4.5" fill="#2f7a6a"></circle><text x="560" y="511" text-anchor="middle" fill="#4a443c" font-size="13" letter-spacing="1.3">CIVIL</text></g><g><line x1="560" y1="285" x2="410.00000000000006" y2="458.20508075688775" stroke="#d9d3c9" stroke-width="1"></line><circle cx="410.00000000000006" cy="458.20508075688775" r="4.5" fill="#2f7a6a"></circle><text x="398.00000000000006" y="462.20508075688775" text-anchor="end" fill="#4a443c" font-size="13" letter-spacing="1.3">STRUCTURAL</text></g><g><line x1="560" y1="285" x2="300.1923788646684" y2="385" stroke="#d9d3c9" stroke-width="1"></line><circle cx="300.1923788646684" cy="385" r="4.5" fill="#2f7a6a"></circle><text x="288.1923788646684" y="389" text-anchor="end" fill="#4a443c" font-size="13" letter-spacing="1.3">HVAC</text></g><g><line x1="560" y1="285" x2="260" y2="285" stroke="#d9d3c9" stroke-width="1"></line><circle cx="260" cy="285" r="4.5" fill="#2f7a6a"></circle><text x="248" y="289" text-anchor="end" fill="#4a443c" font-size="13" letter-spacing="1.3">SAFETY</text></g><g><line x1="560" y1="285" x2="300.1923788646684" y2="184.99999999999997" stroke="#d9d3c9" stroke-width="1"></line><circle cx="300.1923788646684" cy="184.99999999999997" r="4.5" fill="#2f7a6a"></circle><text x="288.1923788646684" y="188.99999999999997" text-anchor="end" fill="#4a443c" font-size="13" letter-spacing="1.3">INSTRUMENTATION</text></g><g><line x1="560" y1="285" x2="409.9999999999999" y2="111.7949192431123" stroke="#d9d3c9" stroke-width="1"></line><circle cx="409.9999999999999" cy="111.7949192431123" r="4.5" fill="#2f7a6a"></circle><text x="397.9999999999999" y="115.7949192431123" text-anchor="end" fill="#4a443c" font-size="13" letter-spacing="1.3">TELECOM</text></g><rect x="456" y="253" width="208" height="64" rx="10" fill="#0a1322"></rect><text x="560" y="291" text-anchor="middle" fill="#eef4f8" font-size="15" letter-spacing="2.4">ELECTRICAL</text></svg><div class="coord-centre">Electrical at the centre</div><div class="coord-list"><div class="coord-item"><div class="coord-name">Process</div><div class="coord-note">I take the load list, and for each load whether it is normal or emergency and whether it needs a VFD.</div></div><div class="coord-item"><div class="coord-name">Mechanical (fixed)</div><div class="coord-note">With the package engineer I agree the scope of work, whether the panel comes with the package, how the load is defined inside the package, and the total package demand.</div></div><div class="coord-item"><div class="coord-name">Mechanical (rotating)</div><div class="coord-note">The electric motors are matched with the pumps.</div></div><div class="coord-item"><div class="coord-name">Piping</div><div class="coord-note">Piping produces the plot plan. I locate the electrical equipment on it, and the substation position is agreed with piping.</div></div><div class="coord-item"><div class="coord-name">Pipeline unit</div><div class="coord-note">I take their information, and where cathodic protection is needed I provide its power supply.</div></div><div class="coord-item"><div class="coord-name">Architecture</div><div class="coord-note">Not only the substation building: we agree the openings of the buildings too, and I take the ceiling type to choose the luminaire. A false ceiling means it is not surface-mounted.</div></div><div class="coord-item"><div class="coord-name">Civil</div><div class="coord-note">I give the cable routes to civil to check against the plot plan.</div></div><div class="coord-item"><div class="coord-name">Structural</div><div class="coord-note">I give equipment dimensions and weights to structural for the foundations.</div></div><div class="coord-item"><div class="coord-name">HVAC</div><div class="coord-note">Little back-and-forth: I give the heat dissipation of the electrical rooms, and the cooling units go on my load list.</div></div><div class="coord-item"><div class="coord-name">Safety</div><div class="coord-note">I take the hazard source list and the area classification, and select the Ex equipment to match. I also place emergency lighting on the escape routes.</div></div><div class="coord-item"><div class="coord-name">Instrumentation</div><div class="coord-note">I take instrument loads to size the UPS, and instrument routes so nothing clashes. Power cables induce noise, so the two are kept apart.</div></div><div class="coord-item"><div class="coord-name">Telecom</div><div class="coord-note">I supply power to the telecom equipment.</div></div></div></section><section class="file-group" aria-labelledby=":R12:"><h2 id="s7" class="file-group-heading">Tools</h2><dl class="file-facts"><div><dt>Analysis and design</dt><dd><bdi>ETAP, DIgSILENT, CYMGRD, PVsyst, Saft Basics</bdi></dd></div><div><dt>Drafting and modelling</dt><dd><bdi>AutoCAD, EPLAN P8 and Pro Panel, Navisworks, Visio</bdi></dd></div><div><dt>Lighting</dt><dd><bdi>DIALux</bdi></dd></div><div><dt>Other</dt><dd><bdi>MATLAB, Word, Excel, PowerPoint</bdi></dd></div></dl></section><section class="file-group" aria-labelledby=":R16:"><h2 id="s8" class="file-group-heading">Education</h2><div class="file-rows"><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">MSc Electrical Engineering, Power Systems</span><span class="file-row-detail">Azad University, Tehran. GPA 19.5/20</span></div><bdi class="file-row-value">2015 – 2017</bdi></div></div><div class="file-row"><div class="file-row-body"><div class="file-row-main"><span class="file-strong">BSc Electrical Engineering, Power</span><span class="file-row-detail">Shahid Rajaee University, Tehran. GPA 16/20</span></div><bdi class="file-row-value">2010 – 2014</bdi></div></div></div><p class="file-caption">Ranked 1st in Power Systems Engineering, Azad University, 2017.</p></section><section class="file-group" aria-labelledby=":R1a:"><h2 id="s9" class="file-group-heading">Training</h2><ul class="file-bullets"><li>Lighting calculation and DIALux, Mazinoor Institute (DIALux Trainer Network)</li><li>Power system analysis with ETAP, Faradars</li><li>EPLAN P8 and EPLAN Pro Panel, Eplan Center</li><li>Building electrical training course, Tehran Institute of Technology</li><li>AutoCAD 2D drafting, Faradars</li></ul></section><section class="file-group" aria-labelledby=":R1e:"><h2 id="s10" class="file-group-heading">Publication</h2><div class="file-text"><p class="file-p">M. Beyrami, S. Naghdalian and M. Hosseini Aliabadi, “Probabilistic multiobjective reconfiguration considering the optimal location of shunt capacitors and distributed generation in distribution networks”, <em>International Transactions on Electrical Energy Systems</em>, 2021.</p></div></section><section class="file-group" aria-labelledby=":R1i:"><h2 id="s11" class="file-group-heading">Contact</h2><dl class="file-facts"><div><dt>Email</dt><dd><bdi>meysambeyrami92@gmail.com</bdi></dd></div><div><dt>LinkedIn</dt><dd><bdi>linkedin.com/in/meysam-beyrami</bdi></dd></div></dl><div class="file-text"><p class="file-p">Email <a class="file-link" href="mailto:meysambeyrami92@gmail.com" target="_blank" rel="noopener noreferrer">meysambeyrami92@gmail.com</a> or connect on <a class="file-link" href="https://www.linkedin.com/in/meysam-beyrami/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p></div></section><footer class="file-closing">Last updated 29 December 2026.</footer>
+  </main>
+</div>
+<nav class="mobilebar" aria-label="Contact">
+  <a class="mobilebar-btn is-primary" href="mailto:meysambeyrami92@gmail.com">Email</a>
+  <a class="mobilebar-btn" href="meysam-beyrami-cv-2027.pdf" download>CV</a>
+  <a class="mobilebar-btn" href="https://www.linkedin.com/in/meysam-beyrami/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+</nav>
+<script src="site.js" defer></script>
+<script type="module">
+import { mountColumn } from './assets/column-motion.js';
+const box = document.querySelector('[data-column]');
 const svg = box && box.querySelector('svg');
 if (svg) {
-  const scene = mountScene(svg);
-  box.classList.add('is-live');
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) scene.renderAt(11.4);
-  else { const start = performance.now() - 6200; const loop = () => { scene.renderAt(((performance.now() - start) / 1000) % scene.duration); requestAnimationFrame(loop); }; loop(); }
-}</script></body>
+  const scene = mountColumn(svg);
+  const cap = document.querySelector('[data-column-stage]');
+  const STAGES = [[0.00,'01 &middot; Lightning protection and earthing'],[0.10,'02 &middot; Generation: gas, solar, wind'],
+    [0.26,'03 &middot; Step-up transformer'],[0.42,'04 &middot; MV switchgear, breaker closes'],
+    [0.56,'05 &middot; Local control panel'],[0.68,'06 &middot; Cable tray to the Ex motor'],
+    [0.90,'07 &middot; Lighting tower on']];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const clamp = (v,a,b) => v<a?a:v>b?b:v;
+  let t = reduce ? 1 : 0, target = t, raf = null, on = false, t0 = performance.now();
+  function loop(now) {
+    raf = null;
+    const d = target - t;
+    t = Math.abs(d) < 0.0015 ? target : t + d * 0.14;
+    scene.renderAt(t, (now - t0) / 1000);
+    if (cap) { let s = STAGES[0][1]; for (const [at, label] of STAGES) if (t >= at) s = label; if (cap.innerHTML !== s) cap.innerHTML = s; }
+    if (on || Math.abs(d) >= 0.0015) raf = requestAnimationFrame(loop);
+  }
+  function paint() {
+    const doc = document.documentElement;
+    const hero = document.querySelector('.hp');
+    const start = hero ? hero.offsetTop + hero.offsetHeight : 0;
+    const end = doc.scrollHeight - innerHeight;
+    target = reduce ? 1 : clamp((scrollY - start) / Math.max(1, end - start), 0, 1);
+    if (reduce) { scene.renderAt(1, 0); return; }
+    if (raf === null) raf = requestAnimationFrame(loop);
+  }
+  const aside = box.closest('.story--column');
+  const heroEl = document.querySelector('.hp');
+  if (aside && heroEl && matchMedia('(max-width:900px)').matches) heroEl.after(aside);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver((es) => { es.forEach((e) => { on = e.isIntersecting; if (on && raf === null) raf = requestAnimationFrame(loop); }); }, { threshold: 0.02 }).observe(box);
+  } else { on = true; raf = requestAnimationFrame(loop); }
+  addEventListener('scroll', paint, { passive: true });
+  addEventListener('resize', paint);
+  paint();
+}
+</script>
+</body>
 </html>
